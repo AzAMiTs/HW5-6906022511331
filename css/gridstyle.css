@@ -2,12 +2,14 @@ a {
     text-decoration: none;
 }
 
-nav {}
+nav {
+    height: 200px;
+}
 
 .content {
-    background-color: rgb(51, 157, 234);
+    background-color: rgb(95, 187, 252);
 }
 
 .nav {
-    background-color: rgb(51, 157, 234);
+    background-color: rgb(95, 187, 252);
 }
